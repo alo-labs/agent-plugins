@@ -14,11 +14,11 @@
       "source": {
         "source": "github",
         "repo": "alo-exp/optimax",
-        "ref": "v0.2.0",
-        "sha": "4a39c1e2740a9459f0c9777a5194f4da5cc797c3"
+        "ref": "v0.3.0",
+        "sha": "bf4df0441f8cb368d93e41a8b8d2831e7e0575bb"
       },
       "description": "Ālo Labs optimizes delegated model selection with independently assessed results.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Shafqat Ullah",
         "url": "https://alolabs.dev"
