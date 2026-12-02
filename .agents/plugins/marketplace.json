@@ -118,6 +118,36 @@
       },
       "category": "Development",
       "strict": true
+    },
+    {
+      "name": "solution-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/alo-exp/silver-bullet.git",
+        "ref": "feat/solution-research-plugin",
+        "path": "plugins/solution-research",
+        "sha": "96132def9a9e3022f7a5394f7638cdba399d1f64"
+      },
+      "description": "Landscape research and rigorous comparison of candidate solutions: discovery ledger, evidence-quoted feature matrix, rubric scores, licence and maturity gates, best-of combinations.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Alo Labs",
+        "email": "info@alolabs.dev"
+      },
+      "homepage": "https://github.com/alo-exp/silver-bullet/tree/main/plugins/solution-research",
+      "repository": "https://github.com/alo-exp/silver-bullet",
+      "license": "BUSL-1.1",
+      "keywords": [
+        "research",
+        "comparison",
+        "feature-matrix",
+        "vendor-selection"
+      ],
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
     }
   ]
 }
