@@ -189,11 +189,11 @@
     {
       "name": "solution-research",
       "source": {
-        "source": "github",
-        "repo": "alo-exp/silver-bullet",
+        "source": "git-subdir",
+        "url": "https://github.com/alo-exp/silver-bullet.git",
+        "path": "plugins/solution-research",
         "ref": "feat/solution-research-plugin",
-        "sha": "96132def9a9e3022f7a5394f7638cdba399d1f64",
-        "path": "plugins/solution-research"
+        "sha": "96132def9a9e3022f7a5394f7638cdba399d1f64"
       },
       "description": "Landscape research and rigorous comparison of candidate solutions: discovery ledger, evidence-quoted feature matrix, rubric scores, licence and maturity gates, best-of combinations.",
       "version": "0.1.0",

@@ -18,8 +18,9 @@ class SolutionResearchEntryTest(unittest.TestCase):
         e = entry(".claude-plugin/marketplace.json")
         self.assertIsNotNone(e, "exactly one solution-research entry")
         src = e["source"]
-        self.assertEqual(src["source"], "github")
-        self.assertEqual(src["repo"], "alo-exp/silver-bullet")
+        # claude.ai ignores `path` on a github source and treats the repo root as the plugin.
+        self.assertEqual(src["source"], "git-subdir")
+        self.assertEqual(src["url"], "https://github.com/alo-exp/silver-bullet.git")
         self.assertEqual(src["path"], PATH)
         self.assertEqual(src["sha"], SHA)
         self.assertEqual(e["license"], "BUSL-1.1")
