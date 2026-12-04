@@ -212,6 +212,33 @@
       ],
       "category": "research",
       "strict": true
+    },
+    {
+      "name": "alo-design",
+      "source": {
+        "source": "github",
+        "repo": "alo-exp/design",
+        "ref": "main",
+        "sha": "b8fb7274079524518f52763ae1ba7a8f60619d1c"
+      },
+      "description": "Ālo Labs design system: DESIGN.md tokens for light and dark, house CSS, self-hosted fonts, page templates, Claude Design previews and a skill that applies the style to Ālo Labs sites.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ālo Labs",
+        "url": "https://alolabs.dev"
+      },
+      "homepage": "https://github.com/alo-exp/design",
+      "repository": "https://github.com/alo-exp/design",
+      "license": "MIT",
+      "keywords": [
+        "design-system",
+        "design.md",
+        "tokens",
+        "css",
+        "alo-labs"
+      ],
+      "category": "design",
+      "strict": true
     }
   ]
 }
