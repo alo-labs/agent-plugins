@@ -6,8 +6,8 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE_VERSION = "0.7.4"
-RELEASE_SHA = "8effd7debb866662650521050987011c06c8b8f1"
+RELEASE_VERSION = "0.7.5"
+RELEASE_SHA = "063e9f9db1dfec61f9f1a2ded01b744905d109a2"
 HOSTS = (
     (".agents/plugins/marketplace.json", "alo-labs-codex",
      {"source": "url", "url": "https://github.com/alo-exp/optimax.git"}),
