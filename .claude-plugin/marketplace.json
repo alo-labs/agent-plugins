@@ -219,10 +219,10 @@
         "source": "github",
         "repo": "alo-exp/design",
         "ref": "main",
-        "sha": "b8fb7274079524518f52763ae1ba7a8f60619d1c"
+        "sha": "69ba5945e0f24dafce475858edc77e3c27f6a6db"
       },
-      "description": "Ālo Labs design system: DESIGN.md tokens for light and dark, house CSS, self-hosted fonts, page templates, Claude Design previews and a skill that applies the style to Ālo Labs sites.",
-      "version": "0.1.0",
+      "description": "Ālo Labs design system: DESIGN.md tokens for light and dark with one house accent, house CSS, self-hosted fonts, page templates, Claude Design previews, a site kit (Docs, Help, search, Pages deploy) and a skill that applies the style to Ālo Labs sites.",
+      "version": "0.3.0",
       "author": {
         "name": "Ālo Labs",
         "url": "https://alolabs.dev"
