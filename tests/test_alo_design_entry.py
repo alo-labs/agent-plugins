@@ -8,7 +8,7 @@ SOURCE = {
     "source": "github",
     "repo": "alo-exp/design",
     "ref": "main",
-    "sha": "69ba5945e0f24dafce475858edc77e3c27f6a6db",
+    "sha": "25061d6c635779ee8e446647cf01f7c38d616fed",
 }
 FORBIDDEN = ("silver bullet", "silver-bullet", "exo-kernel")
 
@@ -32,7 +32,7 @@ class AloDesignEntryTest(unittest.TestCase):
 
     def test_release_metadata(self):
         e = self.entry
-        self.assertEqual(e["version"], "0.3.0")
+        self.assertEqual(e["version"], "0.3.1")
         self.assertEqual(e["license"], "MIT")
         self.assertEqual(e["category"], "design")
         self.assertIs(e["strict"], True)
