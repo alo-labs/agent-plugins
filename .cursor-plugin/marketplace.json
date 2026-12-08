@@ -43,7 +43,7 @@
         "source": "github",
         "repo": "alo-exp/sidekick",
         "ref": "main",
-        "sha": "8496d3f171665e8b5aefe9c2b4c56fd420654d72"
+        "sha": "d10d7f0787e7b0e061fd2766890e6fed96a8601f"
       },
       "description": "Sidekick — AI coding-agent delegation workflows for Cursor. Kay installs through Sidekick, Codex delegates to the local OpenAI Codex CLI, and Cursor stays in the orchestrator role.",
       "version": "0.8.4",
