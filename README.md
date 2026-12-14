@@ -39,6 +39,22 @@ Or: `bash scripts/install-codex.sh --public-release --purge-legacy-skills`
 
 Or: `bash scripts/install-cursor.sh --public-release`
 
+## Install WhatsApp Read
+
+The [WhatsApp Agent](https://github.com/alo-exp/whatsapp-agent) ships a read-only Codex and Claude Code plugin. It searches only approved chats in your local store. Installing it does not pair a device, start the receiver, send messages, or enable automatic replies. Set up your local store and private configuration using the [plugin guide](https://github.com/alo-exp/whatsapp-agent/blob/v0.1.0/help/PLUGINS.md).
+
+**Codex**
+```sh
+codex plugin marketplace add alo-labs/agent-plugins --sparse .agents/plugins
+codex plugin add whatsapp-read@alo-labs-codex
+```
+
+**Claude Code**
+```text
+/plugin marketplace add alo-labs/agent-plugins
+/plugin install whatsapp-read@alo-labs
+```
+
 ## Layout
 
 ```text
