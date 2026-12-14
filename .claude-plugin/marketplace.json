@@ -259,6 +259,26 @@
       },
       "category": "productivity",
       "strict": true
+    },
+    {
+      "name": "wand-whatsapp-agent",
+      "description": "Wand: read-only search and catch-up for approved chats, with guided setup and a local doctor. No sending or automatic replies.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ālo Labs",
+        "url": "https://alolabs.dev"
+      },
+      "homepage": "https://github.com/alo-exp/whatsapp-agent",
+      "repository": "https://github.com/alo-exp/whatsapp-agent",
+      "license": "MIT",
+      "source": {
+        "source": "github",
+        "repo": "alo-exp/whatsapp-agent",
+        "ref": "v0.2.0",
+        "sha": "901a2a8140da068fe6890d954dee74289940ee79"
+      },
+      "category": "productivity",
+      "strict": true
     }
   ]
 }
