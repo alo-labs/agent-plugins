@@ -239,6 +239,26 @@
       ],
       "category": "design",
       "strict": true
+    },
+    {
+      "name": "whatsapp-read",
+      "description": "Read-only search and catch-up over approved chats in your local WhatsApp Agent store. No sending or automatic replies.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ālo Labs",
+        "url": "https://alolabs.dev"
+      },
+      "homepage": "https://github.com/alo-exp/whatsapp-agent",
+      "repository": "https://github.com/alo-exp/whatsapp-agent",
+      "license": "MIT",
+      "source": {
+        "source": "github",
+        "repo": "alo-exp/whatsapp-agent",
+        "ref": "v0.1.0",
+        "sha": "446e7a5552b26d840eef7450c241aa1824665196"
+      },
+      "category": "productivity",
+      "strict": true
     }
   ]
 }
