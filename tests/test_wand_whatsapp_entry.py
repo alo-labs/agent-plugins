@@ -4,7 +4,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCI = (".agents/plugins/marketplace.json", ".claude-plugin/marketplace.json")
-HEAD = "901a2a8140da068fe6890d954dee74289940ee79"
+HEAD = "ae2fd49de2ff2f48b3e10fbb493c0ba38cc819f6"
 
 
 class WandWhatsAppEntry(unittest.TestCase):
@@ -14,7 +14,9 @@ class WandWhatsAppEntry(unittest.TestCase):
                 plugins = json.loads((ROOT / filename).read_text(encoding="utf-8"))["plugins"]
                 wand = [p for p in plugins if p["name"] == "wand-whatsapp-agent"]
                 self.assertEqual(len(wand), 1)
-                self.assertEqual((wand[0]["version"], wand[0]["license"]), ("0.2.0", "MIT"))
-                self.assertEqual((wand[0]["source"]["ref"], wand[0]["source"]["sha"]), ("v0.2.0", HEAD))
+                self.assertEqual((wand[0]["version"], wand[0]["license"]), ("0.3.0", "MIT"))
+                self.assertEqual((wand[0]["source"]["ref"], wand[0]["source"]["sha"]), ("v0.3.0", HEAD))
+                self.assertNotIn("No sending", wand[0]["description"])
+                self.assertIn("owner-signed", wand[0]["description"])
                 legacy = [p for p in plugins if p["name"] == "whatsapp-read"]
                 self.assertEqual(legacy, [])
